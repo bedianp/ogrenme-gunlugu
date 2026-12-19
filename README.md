@@ -8,3 +8,4 @@ bilgileri, örnekleri ve kullandığım kaynakları paylaşacağım.
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 19.12.2026 | Bölge Çalışmaları | [bolge-calismalari.md](cografya/bolge-calismalari.md) |
